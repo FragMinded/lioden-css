@@ -714,23 +714,23 @@ div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
 /* CAVE / MOUND IMAGES */
 
 div.cave-grid>img /* Pregnant Lionesses */ {
-	content: url('https://i.postimg.cc/TTc94wmF/Cave.png') !important
+	content: url('https://i.gyazo.com/479dd7e6660ba3a66199a744e4a46cea.png') !important
 }
 
 a[href$="CAVE ID"]>div.cave-grid>img {
-	content: url('https://i.postimg.cc/TTc94wmF/Cave.png') !important
+	content: url('https://i.gyazo.com/479dd7e6660ba3a66199a744e4a46cea.png') !important
 }
 
 a[href$="lionoverview.php?id=PLAYER ID"]>div.cave-grid>img /* Pride Overview */ {
-	content: url('https://i.postimg.cc/TTc94wmF/Cave.png') !important
+	content: url('https://i.gyazo.com/479dd7e6660ba3a66199a744e4a46cea.png') !important
 }
 
 a[href$="unsorted.php?id=PLAYER ID"]>div.cave-grid>img /* Unsorted */ {
-	content: url('https://i.postimg.cc/TTc94wmF/Cave.png') !important
+	content: url('https://i.gyazo.com/479dd7e6660ba3a66199a744e4a46cea.png') !important
 }
 
 .mound-grid img /* Mound(s) */ {
-	background: url("https://i.postimg.cc/TTc94wmF/Cave.png");
+	background: url("https://i.gyazo.com/479dd7e6660ba3a66199a744e4a46cea.png");
 	width: 0;
 	height: 0;
 	padding-top: 80px;
